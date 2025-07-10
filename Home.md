@@ -1,7 +1,7 @@
 Welcome to the ToxPipe wiki!
 Below are a few helpful links for getting started:
 
-## ToxPipe Applications and Components
+# ToxPipe Applications and Components
 * [Dashy](https://toxpipe.niehs.nih.gov/) - Main ToxPipe dashboard for accessing other components in the stack
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
