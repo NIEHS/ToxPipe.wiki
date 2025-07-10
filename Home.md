@@ -10,7 +10,7 @@ Below are a few helpful links for getting started:
 * [Dashy](https://toxpipe.niehs.nih.gov/) - Main ToxPipe dashboard for accessing other components in the stack
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
-* [Langflow](https://db.toxpipe.niehs.nih.gov/) - Tracking and debugging model behavior and expenses
+* [Langflow](https://db.toxpipe.niehs.nih.gov/) - Tracking and debugging model behavior and expenses (will eventually be moved to https://flows.toxpipe.niehs.nih.gov/)
 * [InterCiteR (repository)](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
 * [ToxPipe Agentic API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
 * [ChemBioTox API](https://rstudio.niehs.nih.gov/chembiotox-api/) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
