@@ -1,7 +1,12 @@
 Welcome to the ToxPipe wiki!
 Below are a few helpful links for getting started:
 
-# ToxPipe Applications and Components
+# ToxPipe Components
+## Documentation and References
+* [Manuscript on Overleaf (current)](https://overleaf.niehs.nih.gov/project/684c44d858d8bea115d92b2e)
+* [Manuscript on Word](https://nih.sharepoint.com/:w:/r/sites/NIEHS-ToxPipeTeam/Shared%20Documents/General/Manuscripts/ToxPipe%20-%20Frontiers%20in%20Computational%20Toxicology%20Manuscript_20240919.docx?d=w2fc86e785b024fec9e5778f6cb6846f2&csf=1&web=1&e=94sfRd)
+
+## Applications
 * [Dashy](https://toxpipe.niehs.nih.gov/) - Main ToxPipe dashboard for accessing other components in the stack
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
@@ -9,3 +14,9 @@ Below are a few helpful links for getting started:
 * [ToxPipe Agentic API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
 * [ChemBioTox API](https://rstudio.niehs.nih.gov/chembiotox-api/) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
 * [ToxPipe Evaluations](https://rstudio.niehs.nih.gov/connect/#/apps/ecbdf6a0-ad7e-4b2d-8625-b54942e51ac8) - Application for running and evaluating ToxPipe models and agents
+
+## Infrastructure
+* GPU server (ehsdttlp30.niehs.nih.gov) - must be on NIEHS VPN to access. Hosts: Dashy, LiteLLM, LibreChat, MongoDB, ChromaDB
+    * MongoDB - Stores LibreChat history, Dockerized
+    * ChromaDB - Stores text embeddings for RAG search, Dockerized
+* [Posit Connect server](https://rstudio.niehs.nih.gov/connect/) - Hosts: ToxPipe API, ToxPipe Evaluations app, ChemBioTox API
