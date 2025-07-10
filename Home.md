@@ -21,3 +21,4 @@ Below are a few helpful links for getting started:
     * MongoDB - Stores LibreChat history, Dockerized
     * ChromaDB - Stores text embeddings for RAG search, Dockerized
 * [Posit Connect server](https://rstudio.niehs.nih.gov/connect/) - Hosts: ToxPipe API, ToxPipe Evaluations app, ChemBioTox API
+* Postgres server (ehsdtt031535.niehs.nih.gov) - Hosts: ChemBioTox, history for ToxPipe agents
