@@ -31,7 +31,7 @@ ehsdttlp30/
 |    |    |    .tool-versions
 |    |    |    bun.lockb
 |    |    |    CHANGELOG.md
-|    |    |    docker-compose.override.yml
+|    |    |    docker-compose.override.yml : docker settings, will override settings in docker-compose.yml and append if not in docker-compose.yml
 |    |    |    docker-compose.yml
 |    |    |    Dockerfile
 |    |    |    Dockerfile.multi
