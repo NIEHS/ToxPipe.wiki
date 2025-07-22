@@ -14,7 +14,7 @@ Below are a few helpful links for getting started:
 * [InterCiteR (repository)](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
 * [ToxPipe Agentic API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
 * [ChemBioTox API](https://rstudio.niehs.nih.gov/chembiotox-api/) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
-* [ToxPipe Evaluations](https://rstudio.niehs.nih.gov/connect/#/apps/ecbdf6a0-ad7e-4b2d-8625-b54942e51ac8) - Application for running and evaluating ToxPipe models and agents
+* [ToxPipe Evaluations](https://rstudio.niehs.nih.gov/tox-eval/) - Application for running and evaluating ToxPipe models and agents
 
 ## Infrastructure
 * GPU server (ehsdttlp30.niehs.nih.gov) - must be on NIEHS VPN to access. Hosts: Dashy, LiteLLM, LibreChat, MongoDB, ChromaDB
