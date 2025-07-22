@@ -31,12 +31,12 @@ ehsdttlp30/
 |    |    |    .tool-versions
 |    |    |    bun.lockb
 |    |    |    CHANGELOG.md
-|    |    |    docker-compose.override.yml : docker settings, will override settings in docker-compose.yml and append if not in docker-compose.yml
-|    |    |    docker-compose.yml          : main docker settings file, don't edit directly
+|    |    |    docker-compose.override.yml : Docker settings, will override settings in docker-compose.yml and append if not in docker-compose.yml
+|    |    |    docker-compose.yml          : main Docker settings file, don't edit directly
 |    |    |    Dockerfile
 |    |    |    Dockerfile.multi
 |    |    |    eslint.config.mjs
-|    |    |    librechat.yaml
+|    |    |    librechat.yaml              : config for LibreChat, specify models to use and where to find them/where they are hosted
 |    |    |    LICENSE
 |    |    |    logs_debug.txt
 |    |    |    package-lock.json
