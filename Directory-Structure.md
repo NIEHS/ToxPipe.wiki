@@ -1,5 +1,6 @@
 This page outlines the directory structure of all ToxPipe-related assets on the NIEHS GPU server (ehsdttlp30). This may be helpful for located where a specific part of the ToxPipe ecosystem is located.
 
+```
 ehsdttlp30
 +-- /
 |    +-- toxpipe/
@@ -44,3 +45,4 @@ ehsdttlp30
             - package.json
             - rag.yml
             - README.md
+```
