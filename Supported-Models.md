@@ -44,9 +44,8 @@
 * `cohere-command-r-plus` | https://toxpipe-chat.openai.azure.com
 
 ## Google Gemini Models
-* `gemini-2.5-flash-preview-04-17` | Google Cloud
-* `gemini-2.5-pro-preview-03-25` | Google Cloud
-* `gemini-2.0-flash-thinking-exp-01-21` | Google Cloud
+* `gemini-2.5-flash` | Google Cloud
+* `gemini-2.5-pro` | Google Cloud
 * `gemini-2.0-flash-exp` | Google Cloud
 * `gemini-1.5-pro` | Google Cloud
 * `gemini-1.5-flash` | Google Cloud
