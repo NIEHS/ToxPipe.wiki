@@ -4,26 +4,26 @@ ehsdttlp30
 - /
     - toxpipe/
         - LibreChat/
-            - .devcontainer
-            - .github
-            - .husky
-            - .litellm
-            - .vscode
-            - api
-            - client
-            - config
-            - data-node-from-trey
-            - e2e
-            - helm
-            - images
-            - init-db.sh
-            - litellm
-            - logs
-            - meili_data_v1.12
-            - packages
-            - redis
-            - uploads
-            - utils
+            - .devcontainer/
+            - .github/
+            - .husky/
+            - .litellm/
+            - .vscode/
+            - api/
+            - client/
+            - config/
+            - data-node-from-trey/
+            - e2e/
+            - helm/
+            - images/
+            - init-db.sh/
+            - litellm/
+            - logs/
+            - meili_data_v1.12/
+            - packages/
+            - redis/
+            - uploads/
+            - utils/
 
             - .dockerignore
             - .env
