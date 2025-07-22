@@ -12,7 +12,7 @@ ehsdttlp30/
 |    |    |    api/
 |    |    |    client/
 |    |    |    config/
-|    |    |    data-node-from-trey/
+|    |    |    data-node-from-trey/        : MongoDB database persistent storage (chat/agent history), this is bound to the mongodb Docker container as a volume
 |    |    |    e2e/
 |    |    |    helm/
 |    |    |    images/
@@ -25,14 +25,14 @@ ehsdttlp30/
 |    |    |    uploads/
 |    |    |    utils/
 |    |    |    .dockerignore
-|    |    |    .env
+|    |    |    .env                        : config for LibreChat, specify environment variables needed by LibreChat here 
 |    |    |    .gitignore
 |    |    |    .prettierrc
 |    |    |    .tool-versions
 |    |    |    bun.lockb
 |    |    |    CHANGELOG.md
 |    |    |    docker-compose.override.yml : docker settings, will override settings in docker-compose.yml and append if not in docker-compose.yml
-|    |    |    docker-compose.yml
+|    |    |    docker-compose.yml          : main docker settings file, don't edit directly
 |    |    |    Dockerfile
 |    |    |    Dockerfile.multi
 |    |    |    eslint.config.mjs
