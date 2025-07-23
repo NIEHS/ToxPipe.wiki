@@ -1,6 +1,6 @@
 This page outlines the directory structure of all ToxPipe-related assets on the NIEHS GPU server (ehsdttlp30). This may be helpful for located where a specific part of the ToxPipe ecosystem is located.
 
-To access the GPU server, use ```ssh ehsdttlp30``` when **connected to the VPN**. 
+To access the GPU server, use ```ssh ehsdttlp30``` when **connected to the VPN**. You may need to have an account made on that server before you can access it.
 
 ```
 ehsdttlp30/
