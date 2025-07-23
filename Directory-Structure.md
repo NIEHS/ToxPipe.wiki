@@ -2,6 +2,7 @@ This page outlines the directory structure of all ToxPipe-related assets on the 
 
 To access the GPU server, use ```ssh ehsdttlp30``` when **connected to the VPN**. You may need to have an account made on that server before you can access it.
 
+# ToxPipe Directory Structure
 ```
 ehsdttlp30/
 |    toxpipe/
@@ -44,4 +45,10 @@ ehsdttlp30/
 |    |    |    package.json
 |    |    |    rag.yml                     : unused?
 |    |    |    README.md                   : LibreChat README 
+```
+
+# Dockerfiles
+
+```yaml
+
 ```
