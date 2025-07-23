@@ -1,4 +1,4 @@
 # Starting/Stopping LibreChat
 1. Connect to ```ehsdttlp30``` using your ssh tool of choice.
 2. Navigate to the ToxPipe LibreChat directory: ```cd /toxpipe/LibreChat```
-3. Use ```bash docker compose up -d```
+3. Use ```docker compose up``` to run the Docker containers needed for ToxPipe. Add the ```-d``` flag at the end to run in detached mode. Use ```docker compose down``` to stop all Docker containers needed for ToxPipe. You can use ```docker compose up/down <container name>``` to start/stop a single container.
