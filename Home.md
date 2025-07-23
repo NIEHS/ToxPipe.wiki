@@ -7,7 +7,6 @@ Below are a few helpful links for getting started:
 * [Manuscript on Word](https://nih.sharepoint.com/:w:/r/sites/NIEHS-ToxPipeTeam/Shared%20Documents/General/Manuscripts/ToxPipe%20-%20Frontiers%20in%20Computational%20Toxicology%20Manuscript_20240919.docx?d=w2fc86e785b024fec9e5778f6cb6846f2&csf=1&web=1&e=94sfRd)
 
 ## Applications
-* [Dashy](https://toxpipe.niehs.nih.gov/) - Main ToxPipe dashboard for accessing other components in the stack
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
 * [Langflow](https://db.toxpipe.niehs.nih.gov/) - Tracking and debugging model behavior and expenses (will eventually be moved to https://flows.toxpipe.niehs.nih.gov/)
