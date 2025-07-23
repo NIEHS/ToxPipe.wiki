@@ -126,6 +126,8 @@ volumes:
 ```
 
 ## docker-compose.override.yml
+The file ```docker-compose.override.yaml``` exists alongside ```docker-compose.yaml``` and is meant to allow a user to provide additional configuration options without needing to modify the original configuration file. An option specified in ```docker-compose.override.yaml``` will **override** the option of the same name if it is already specified in ```docker-compose.yaml```. If the option is not specified in ```docker-compose.yaml```, then the option from ```docker-compose.override.yaml``` will be added to the overall configuration. 
+
 ```yaml
 version: '3.4'
 
