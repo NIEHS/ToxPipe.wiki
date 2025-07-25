@@ -1,25 +1,25 @@
 * `model-name` | host
 
 ## AI21 Labs Models
-* `ai21-jurassic-2-ultra` | AWS
-* `ai21-jamba-instruct` | AWS
+* `ai21-jurassic-2-ultra` | AWS Bedrock
+* `ai21-jamba-instruct` | AWS Bedrock
  
 ## Amazon Models
-* `amazon-nova-pro` | AWS
-* `amazon-nova-lite` | AWS
-* `amazon-nova-micro` | AWS
-* `amazon-titan-text-premier` | AWS
+* `amazon-nova-pro` | AWS Bedrock
+* `amazon-nova-lite` | AWS Bedrock
+* `amazon-nova-micro` | AWS Bedrock
+* `amazon-titan-text-premier` | AWS Bedrock
 
 ## Anthropic Claude Models
-* `claude-3-7-sonnet` | AWS
-* `claude-3-5-sonnet-v2` | AWS
-* `claude-3-5-haiku` | AWS
-* `claude-3-5-sonnet` | AWS
-* `claude-3-opus` | AWS
-* `claude-3-sonnet` | AWS
-* `claude-3-haiku` | AWS
-* `claude-v2.1` | AWS
-* `claude-instant` | AWS
+* `claude-3-7-sonnet` | AWS Bedrock
+* `claude-3-5-sonnet-v2` | AWS Bedrock
+* `claude-3-5-haiku` | AWS Bedrock
+* `claude-3-5-sonnet` | AWS Bedrock
+* `claude-3-opus` | AWS Bedrock
+* `claude-3-sonnet` | AWS Bedrock
+* `claude-3-haiku` | AWS Bedrock
+* `claude-v2.1` | AWS Bedrock
+* `claude-instant` | AWS Bedrock
 
 ## Azure OpenAI Models
 * `azure-o4-mini` | https://toxpipe-chat.openai.azure.com
@@ -63,10 +63,10 @@
 * `llama2-70b` | AWS Bedrock 
 
 ## Mistral AI Models
-* `mistral-large` | AWS
-* `mistral-large-2` | AWS
-* `mistral-7b-instruct` | AWS
-* `mixtral-8x7b-instruct` | AWS
+* `mistral-large` | AWS Bedrock
+* `mistral-large-2` | AWS Bedrock
+* `mistral-7b-instruct` | AWS Bedrock
+* `mixtral-8x7b-instruct` | AWS Bedrock
 
 ## Deepseek Models
 * `deepseek-r1` | https://DeepSeek-R1-toxpipe.eastus2.models.ai.azure.com/v1/chat/completions
