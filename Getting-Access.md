@@ -1,1 +1,1 @@
-Contact [our developers](mailto:combspk@nih.gov) to request an API key.
+Contact [our developers](mailto:combspk@nih.gov) to request an API key. This key can be input into [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) to gain programmatic access to ToxPipe models.
