@@ -10,7 +10,7 @@ ehsdttlp30/
 |    |    |    .devcontainer/
 |    |    |    .github/
 |    |    |    .husky/
-|    |    |    .litellm/
+|    |    |    .litellm/                  : Configuration for LiteLLM instance 
 |    |    |    .vscode/
 |    |    |    api/
 |    |    |    client/
@@ -20,7 +20,6 @@ ehsdttlp30/
 |    |    |    helm/
 |    |    |    images/
 |    |    |    init-db.sh/
-|    |    |    litellm/
 |    |    |    logs/
 |    |    |    meili_data_v1.12/
 |    |    |    packages/
