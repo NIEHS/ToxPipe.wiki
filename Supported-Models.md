@@ -51,16 +51,16 @@
 * `gemini-1.5-flash` | Google Cloud
 
 ## Meta Llama Models
-* `llama3-3-70b` | AWS
-* `llama3-2-90b` | AWS
-* `llama3-2-11b` | AWS
-* `llama3-1-405b` | AWS
-* `llama3-1-70b` | AWS
-* `llama3-1-8b` | AWS
-* `llama3-70b` | AWS
-* `llama3-8b` | AWS
-* `llama2-13b` | AWS
-* `llama2-70b` | AWS
+* `llama3-3-70b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-3-70b-instruct-v1:0
+* `llama3-2-90b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-2-90b-instruct-v1:0
+* `llama3-2-11b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-2-11b-instruct-v1:0
+* `llama3-1-405b` | AWS Bedrock 
+* `llama3-1-70b` | AWS Bedrock 
+* `llama3-1-8b` | AWS Bedrock 
+* `llama3-70b` | AWS Bedrock 
+* `llama3-8b` | AWS Bedrock 
+* `llama2-13b` | AWS Bedrock 
+* `llama2-70b` | AWS Bedrock 
 
 ## Mistral AI Models
 * `mistral-large` | AWS
