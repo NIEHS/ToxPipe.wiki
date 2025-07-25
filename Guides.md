@@ -11,6 +11,7 @@ Regardless of the host of the model to be added, you will need to navigate to th
 2. Navigate to the ToxPipe LibreChat directory: ```cd /toxpipe/LibreChat```
 
 ### From Azure
+1. Sign into an AWS account with administrative permissions: https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1.
 ### From AWS
 ### From Google Cloud
 ### From Ollama
