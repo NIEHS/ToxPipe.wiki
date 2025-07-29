@@ -13,4 +13,5 @@ The LibreChat GitHub repository is available [here](https://github.com/danny-avi
 You may upload a file to an agent to be used in a file search.
 1. Select an agent or create a new agent.
 2. Ensure the **Enable File Search** option is checked, and click ** Upload for File Search ** and select one or more files to upload.
+
 ![agent upload file](https://github.com/NIEHS/ToxPipe/blob/main/docs/agent-file-upload.png)
