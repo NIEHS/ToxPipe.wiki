@@ -13,7 +13,7 @@ This error indicates that the model you are attempting to access is either not s
 LLMs are AI language models - although they may produce content that _appears_ humanlike, they do not "think" in the same way humans do to generate it. Instead, they follow idiosyncrasies that may seem counterintuitive to how a human might solve a problem and thus might require one to change a prompt to better align with what the AI might understand. This section will cover common issues related to prompting and possible solutions.
 
 ## The model doesn't understand my uploaded document
-* Due to current architecture limitations, LLMs do not preserve the structure of an uploaded file. Therefore, they do not understand how to refer to individual pages of documents by page number or individual sections by title. We recommend editing your queries to be more context/content-based rather than structure/page-based. For example:
+Due to current architecture limitations, LLMs do not preserve the structure of an uploaded file. Therefore, they do not understand how to refer to individual pages of documents by page number or individual sections by title. We recommend editing your queries to be more context/content-based rather than structure/page-based. For example:
 
 `Analyze the Authors section from pages 3-4 and give me a list of all the contributing authors listed there.`
 
