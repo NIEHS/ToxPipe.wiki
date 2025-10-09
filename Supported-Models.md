@@ -1,16 +1,20 @@
 * `model-name` | host
 
 ## AI21 Labs Models
-* `ai21-jurassic-2-ultra` | AWS Bedrock
-* `ai21-jamba-instruct` | AWS Bedrock
+* `ai21-jamba-1.5-mini` | AWS Bedrock
+* `ai21-jamba-1.5-large` | AWS Bedrock
  
 ## Amazon Models
+* `amazon-nova-premier` | AWS Bedrock
 * `amazon-nova-pro` | AWS Bedrock
 * `amazon-nova-lite` | AWS Bedrock
 * `amazon-nova-micro` | AWS Bedrock
 * `amazon-titan-text-premier` | AWS Bedrock
 
 ## Anthropic Claude Models
+* `claude-4.1-opus` | AWS Bedrock
+* `claude-4-sonnet` | AWS Bedrock
+* `claude-4-opus` | AWS Bedrock
 * `claude-3-7-sonnet` | AWS Bedrock
 * `claude-3-5-sonnet-v2` | AWS Bedrock
 * `claude-3-5-haiku` | AWS Bedrock
@@ -22,6 +26,10 @@
 * `claude-instant` | AWS Bedrock
 
 ## Azure OpenAI Models
+* `azure-gpt-5` | https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-mini` | https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-nano` | https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-chat` | https://toxpipe-chat.openai.azure.com
 * `azure-o4-mini` | https://toxpipe-chat.openai.azure.com
 * `azure-o3` | https://toxpipe-chat.openai.azure.com
 * `azure-o3-mini` | https://toxpipe-chat.openai.azure.com
@@ -51,6 +59,7 @@
 * `gemini-1.5-flash` | Google Cloud
 
 ## Meta Llama Models
+* `llama4-scout-17b-instruct` | AWS Bedrock
 * `llama3-3-70b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-3-70b-instruct-v1:0
 * `llama3-2-90b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-2-90b-instruct-v1:0
 * `llama3-2-11b` | AWS Bedrock - note: requires inference profile to use: us.meta.llama3-2-11b-instruct-v1:0
@@ -67,9 +76,6 @@
 * `mistral-large-2` | AWS Bedrock
 * `mistral-7b-instruct` | AWS Bedrock
 * `mixtral-8x7b-instruct` | AWS Bedrock
-
-## Deepseek Models
-* `deepseek-r1` | https://DeepSeek-R1-toxpipe.eastus2.models.ai.azure.com/v1/chat/completions
 
 ## Ollama Models
 * `ollama-llama3` | Ollama on GPU server (ehsdttlp30:11434)
