@@ -1,0 +1,49 @@
+# Supported models
+A subset of the available models in ToxPipe have been tested with the ToxPipe API and are confirmed as supported. 
+
+## Supported
+These models are confirmed as working properly with the ToxPipe API.
+- azure-gpt-5
+- azure-gpt-5-mini
+- azure-gpt-5-nano
+- azure-gpt-o4-mini
+- azure-o3
+- azure-o3-mini
+- azure-o1
+- azure-gpt-4-1
+- azure-gpt-4-1-nano
+- azure-gpt-4o 
+- azure-gpt-4o-mini
+- gemini-2.5-flash
+- gemini-2.5-pro
+- llama4-scout-17b-instruct*
+- mistral-large-2*
+- mistral-7b-instruct*
+- mixtral-8x7b-instruct
+- claude-4.1-opus
+- claude-4-sonnet
+- claude-4-opus
+- azure-gpt-5-chat
+- amazon-nova-premier
+
+## Partially supported / in-development
+These models may occasionally work with the ToxPipe API: development into understanding and fully supporting these models is ongoing.
+- amazon-nova-lite
+- amazon-nova-pro
+- llama3-3-70b
+
+## Unsupported, future support possible
+These models are currently unsupported by the ToxPipe API and may not work properly. These models hypothetically could work with the ToxPipe API, but this functionality is not under active development.
+- llama4-maverick-17b-instruct - last message needs to be user
+- llama3-2-90b - last message needs to be user
+- llama3-2-11b - last message needs to be user
+- mistral-large - last message needs to be user
+- ai21-jamba-1.5-large - last message needs to be user
+- ai21-jamba-1.5-mini - last message needs to be user
+- azure-o3-pro - tools[0].name error 
+- cohere-command-r-plus - invalid param?
+
+## Unsupported, incompatible
+These models were not designed to support tool calls and thus are not supported by ToxPipe API.
+- azure-o3-deep-research
+- azure-o1-mini
