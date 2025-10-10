@@ -28,7 +28,7 @@ These models are confirmed as working properly with the ToxPipe API.
 - amazon-nova-premier
 
 ## Partially supported / in-development
-These models may occasionally work with the ToxPipe API: development into understanding and fully supporting these models is ongoing.
+These models may occasionally work with the ToxPipe API: development into understanding and fully supporting these models is ongoing. At the moment, expect performance to be inconsistent and errors to occur as these models do not always use available tools or generate correctly-formatted output.
 - amazon-nova-lite
 - amazon-nova-pro
 - llama3-3-70b
