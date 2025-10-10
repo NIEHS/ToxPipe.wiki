@@ -35,7 +35,7 @@ These models may occasionally work with the ToxPipe API: development into unders
 
 ## Unsupported, future support possible
 These models are currently unsupported by the ToxPipe API and may not work properly. These models hypothetically could work with the ToxPipe API, but this functionality is not under active development.
-- llama4-maverick-17b-instruct - last message needs to be user
+- llama4-maverick-17b-instruct - `last message needs to be user`
 - llama3-2-90b - `last message needs to be user`
 - llama3-2-11b - `last message needs to be user`
 - mistral-large - `last message needs to be user`
