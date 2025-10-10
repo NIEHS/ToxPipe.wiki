@@ -16,9 +16,9 @@ These models are confirmed as working properly with the ToxPipe API.
 - azure-gpt-4o-mini
 - gemini-2.5-flash
 - gemini-2.5-pro
-- llama4-scout-17b-instruct*
-- mistral-large-2*
-- mistral-7b-instruct*
+- llama4-scout-17b-instruct
+- mistral-large-2
+- mistral-7b-instruct
 - mixtral-8x7b-instruct
 - claude-4.5-sonnet
 - claude-4.1-opus
