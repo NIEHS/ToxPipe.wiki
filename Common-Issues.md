@@ -1,5 +1,5 @@
 # Common considerations
-Start here if your agent/model is not behaving as intended:
+Start here if your agent/model is not behaving as intended. Keep in mind that AI and LLMs are an emerging and rapidly developing technology, and thus they may not be suitable for all use cases.
 * Prompt engineering can make a big difference. If a model is behaving too rigidly or ignoring your input, try relaxing or changing the prompt supplied to it. Some models may attempt to follow their instructions too strictly or literally, causing them to behave unexpectedly.
 * If your model is not outputting in a certain format (e.g., JSON, list, etc.), try switching to a different model - not all models support this type of behavior.
 * If your model is not using supplied tools, try switching to a different model - not all models support this type of behavior. For instance, o3-deep-research will not use tools.
@@ -27,3 +27,6 @@ Due to current architecture limitations, LLMs do not preserve the structure of a
 Should instead be:
 
 `Give me a list of all the contributing authors in this paper.`
+
+## Examples
+Providing examples to an AI model as part of its prompt can help it better understand how to respond to a request of a certain format.
