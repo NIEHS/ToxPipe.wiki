@@ -2,12 +2,19 @@
 Start here if your agent/model is not behaving as intended:
 * Prompt engineering can make a big difference. If a model is behaving too rigidly or ignoring your input, try relaxing or changing the prompt supplied to it. Some models may attempt to follow their instructions too strictly or literally, causing them to behave unexpectedly.
 * If your model is not outputting in a certain format (e.g., JSON, list, etc.), try switching to a different model - not all models support this type of behavior.
+* If your model is not using supplied tools, try switching to a different model - not all models support this type of behavior. For instance, o3-deep-research will not use tools.
 
-# Problems accessing ToxPipe tools
-
-# Problems using models
+# Problems using or accessing models
 ## Publisher Model <model name> was not found or your project does not have access to it.
-This error indicates that the model you are attempting to access is either not supported by or no longer available (if once supported by ToxPipe) to ToxPipe. Try a different model type.
+This error indicates that the model you are attempting to access is either not supported by or no longer available (if once supported by ToxPipe) to ToxPipe. Try a different model type. A list of available models can be found [here](https://litellm.toxpipe.niehs.nih.gov/models).
+
+## Rate limit errors
+You may encounter rate limit errors when attempting to quickly and/or repeatedly access an AI model (e.g., when using a script to query a model automatically). There are a few options to try in this case:
+* Try a different model. Different models have different quotas.
+* Try a locally-hosted model via Ollama. 
+* Evaluate how much of your code needs to be performed by an AI model. Can some work be done through "traditional" code?
+* Implement retry with exponential backoff for queries to the model.
+* After exhausting other potential solutions, contact the administrator of your ToxPipe instance for increasing the quota or more specialized support. Please include the name(s) of the models you are using in your request.
 
 # Prompt/query considerations
 LLMs are AI language models - although they may produce content that _appears_ humanlike, they do not "think" in the same way humans do to generate it. Instead, they follow idiosyncrasies that may seem counterintuitive to how a human might solve a problem and thus might require one to change a prompt to better align with what the AI might understand. This section will cover common issues related to prompting and possible solutions.
