@@ -1,3 +1,6 @@
+# Availability
+The NIEHS deployment of the ToxPipe API can be found [here](https://rstudio.niehs.nih.gov/toxpipe-api/). Code pertaining to the API can be found [here](https://github.com/NIEHS/ToxPipe/tree/main/src/toxpipe-api).
+
 # Supported models
 A subset of the available models in ToxPipe have been tested with the ToxPipe API and are confirmed as supported. 
 
