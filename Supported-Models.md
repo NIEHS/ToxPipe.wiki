@@ -1,6 +1,5 @@
 The following are a list of all AI models that are currently supported by the NIEHS deployment of ToxPipe. Each model is formatted as follows:
-## Model Provider
-* `model-name` | host
+* `model-name` | host/location
 
 ## AI21 Labs Models
 * `ai21-jamba-1.5-mini` | AWS Bedrock
@@ -86,7 +85,7 @@ The following are a list of all AI models that are currently supported by the NI
 * `openbiollm-llama3-70b` | Ollama on GPU server (ehsdttlp30:11434)
 * `ollama-reflection` | Ollama on GPU server (ehsdttlp30:11434)
 
-## Embeddings
+## Embedding Models (Assorted Providers)
 * `text-embedding-3-small` | https://toxpipe-chat.openai.azure.com
 * `text-embedding-3-large` | https://toxpipe-chat.openai.azure.com
 * `text-embedding-ada-002` | https://toxpipe-chat.openai.azure.com
