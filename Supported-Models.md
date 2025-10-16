@@ -27,37 +27,37 @@ The following are a list of all AI models that are currently supported by the NI
 * `claude-instant` | AWS Bedrock
 
 ## Azure OpenAI Models
-* `azure-gpt-5` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-5-mini` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-5-nano` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-5-chat` | https://toxpipe-chat.openai.azure.com
-* `azure-o4-mini` | https://toxpipe-chat.openai.azure.com
-* `azure-o3` | https://toxpipe-chat.openai.azure.com
-* `azure-o3-mini` | https://toxpipe-chat.openai.azure.com
-* `azure-o1` | https://toxpipe-chat.openai.azure.com
-* `azure-o1-preview` | https://toxpipe-chat.openai.azure.com
-* `azure-o1-mini` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4-5-preview` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4-1` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4-1-nano` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4o` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4o-mini` | https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-mini` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-nano` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-5-chat` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o4-mini` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o3` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o3-mini` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o1` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o1-preview` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-o1-mini` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4-5-preview` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4-1` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4-1-nano` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4o` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4o-mini` | Azure - https://toxpipe-chat.openai.azure.com
 * `azure-gpt-4-turbo-preview` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-3.5-turbo` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-3.5-turbo-16k` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4-32k` | https://toxpipe-chat.openai.azure.com
-* `azure-gpt-4-turbo-20240409` | https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-3.5-turbo` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-3.5-turbo-16k` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4-32k` | Azure - https://toxpipe-chat.openai.azure.com
+* `azure-gpt-4-turbo-20240409` | Azure - https://toxpipe-chat.openai.azure.com
 
 ## Cohere Models
-* `cohere-command-r-plus` | https://toxpipe-chat.openai.azure.com
+* `cohere-command-r-plus` | Azure - https://toxpipe-chat.openai.azure.com
 
 ## Google Gemini Models
-* `gemini-2.5-flash` | Google Cloud
-* `gemini-2.5-pro` | Google Cloud
-* `gemini-2.0-flash-exp` | Google Cloud
-* `gemini-1.5-pro` | Google Cloud
-* `gemini-1.5-flash` | Google Cloud
+* `gemini-2.5-flash` | Google Cloud / Vertex AI
+* `gemini-2.5-pro` | Google Cloud / Vertex AI
+* `gemini-2.0-flash-exp` | Google Cloud / Vertex AI
+* `gemini-1.5-pro` | Google Cloud / Vertex AI
+* `gemini-1.5-flash` | Google Cloud / Vertex AI
 
 ## Meta Llama Models
 * `llama4-scout-17b-instruct` | AWS Bedrock
@@ -79,15 +79,15 @@ The following are a list of all AI models that are currently supported by the NI
 * `mixtral-8x7b-instruct` | AWS Bedrock
 
 ## Ollama Models
-* `ollama-llama3` | Ollama on GPU server (ehsdttlp30:11434)
-* `ollama-llama3-70b` | Ollama on GPU server (ehsdttlp30:11434)
-* `ollama-llama3.1-70b` | Ollama on GPU server (ehsdttlp30:11434)
-* `openbiollm-llama3-70b` | Ollama on GPU server (ehsdttlp30:11434)
-* `ollama-reflection` | Ollama on GPU server (ehsdttlp30:11434)
+* `ollama-llama3` | Ollama on local GPU server (ehsdttlp30:11434)
+* `ollama-llama3-70b` | Ollama on local GPU server (ehsdttlp30:11434)
+* `ollama-llama3.1-70b` | Ollama on local GPU server (ehsdttlp30:11434)
+* `openbiollm-llama3-70b` | Ollama on local GPU server (ehsdttlp30:11434)
+* `ollama-reflection` | Ollama on local GPU server (ehsdttlp30:11434)
 
 ## Embedding Models (Assorted Providers)
-* `text-embedding-3-small` | https://toxpipe-chat.openai.azure.com
-* `text-embedding-3-large` | https://toxpipe-chat.openai.azure.com
-* `text-embedding-ada-002` | https://toxpipe-chat.openai.azure.com
-* `ollama-nomic-embed-text` | Ollama on GPU server (ehsdttlp30:11434)
-* `ollama-stella-en-1.5b-v5` | Ollama on GPU server (ehsdttlp30:11434)
+* `text-embedding-3-small` | Azure - https://toxpipe-chat.openai.azure.com
+* `text-embedding-3-large` | Azure - https://toxpipe-chat.openai.azure.com
+* `text-embedding-ada-002` | Azure - https://toxpipe-chat.openai.azure.com
+* `ollama-nomic-embed-text` | Ollama on local GPU server (ehsdttlp30:11434)
+* `ollama-stella-en-1.5b-v5` | Ollama on local GPU server (ehsdttlp30:11434)
