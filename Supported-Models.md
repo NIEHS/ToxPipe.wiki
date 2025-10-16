@@ -1,3 +1,5 @@
+The following are a list of all AI models that are currently supported by the NIEHS deployment of ToxPipe. Each model is formatted as follows:
+## Model Provider
 * `model-name` | host
 
 ## AI21 Labs Models
