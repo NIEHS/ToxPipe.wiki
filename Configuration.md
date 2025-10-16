@@ -10,3 +10,6 @@ The ```.env``` file stores all environment variables used by the various applica
 
 ## [user-data/conf.yml](https://github.com/NIEHS/ToxPipe/blob/main/src/web/user-data/conf.yml.example)
 The ```user-data/conf.yml``` file is the main configuration file for ToxPipe's [Dashy](https://dashy.to/) dashboard.
+
+## [.litellm/litellm-config.yaml.example](https://github.com/NIEHS/ToxPipe/blob/main/src/web/.litellm/litellm-config.yaml.example)
+The ```.litellm/litellm-config.yaml.example``` file is the main configuration file for ToxPipe's LiteLLM API instance. ToxPipe currently supports models from Amazon Web Services, Azure, Vertex AI, and Ollama.
