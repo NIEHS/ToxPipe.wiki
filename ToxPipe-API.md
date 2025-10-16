@@ -1,3 +1,6 @@
+# About
+The ToxPipe API is an API developed using [FastAPI](https://fastapi.tiangolo.com/) that allows a user to create and query AI agents using the models available in the ToxPipe ecosystem. These agents have tools that access the [ChemBioTox](https://github.com/NIEHS/ChemBioTox-API) [API](https://rstudio.niehs.nih.gov/chembiotox-api/), which supplements the model's training knowledge with predicted and experimental data for over 1 million chemicals. Additionally, the ToxPipe API allows users to query an AI model or agent with additional support for a literature or RAG search. The literature search retrieves relevant scientific literature from PubMed from which the model synthesizes its response. The RAG search supplies the model or agent with text embeddings generated from the [National Toxicology Program (NTP)](https://ntp.niehs.nih.gov/publications) and [ChEMBL](https://www.ebi.ac.uk/chembl/) from which it synthesizes its response.
+
 # Availability
 The NIEHS deployment of the ToxPipe API can be found [here](https://rstudio.niehs.nih.gov/toxpipe-api/). Code pertaining to the API can be found [here](https://github.com/NIEHS/ToxPipe/tree/main/src/toxpipe-api).
 
