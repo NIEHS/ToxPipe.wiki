@@ -1,5 +1,5 @@
 Welcome to the ToxPipe wiki!
-Below are a few helpful links for getting started:
+Below are a few helpful links for getting started. These links may also be accessed at the main [ToxPipe Dashboard](https://toxpipe.niehs.nih.gov/).
 
 # ToxPipe Components
 ## Documentation and References
