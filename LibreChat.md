@@ -14,7 +14,22 @@ The LibreChat GitHub repository is available [here](https://github.com/danny-avi
 # Agents
 ## Adding tools to an agent
 When creating an agent, there are multiple ways to add tools for the agent to call:
-1. 
+![adding tools to an agent](https://github.com/NIEHS/ToxPipe/blob/main/docs/agent_tools.png)
+1. **Add MCP Server Tools** - Add tools from available MCP servers.
+2. **Add Tools** - Add tools from sources provided by LibreChat.
+3. **Add Actions** - Provide an OpenAPI schema to automatically generate tools.
+
+For methods 1 and 2, simply click on the corresponding button to open a modal containing available tools to add to the agent. Click the green "Add+" button for each tool you would like to add. For method 3, follow the below instructions:
+1. Click the **Add Actions** button. You will be taken to a new screen to fill in details about the API you would like to generate tools from.
+2. Click the "Authentication" dropdown menu (if applicable). Select the correct authentication method and fill in your credentials (e.g., an API key).
+3. Retrieve then OpenAPI schema JSON or YAML from the API you would like to use.
+4. Under the "Schema" header, copy and paste your retrieved OpenAPI schema in the corresponding text box. If the schema is valid, a set of "Available Actions" should appear under the schema text box, with one entry per endpoint in the API.
+
+![agent actions](https://github.com/NIEHS/ToxPipe/blob/main/docs/agent-actions.png)
+
+5. Supply the URL to the API's privacy policy in the text box under the "Privacy Policy URL" header, if applicable.
+6. Press the green "Create" button.
+
 
 ## Uploading files with agents
 You may upload a file to an agent to be used in a file search.
