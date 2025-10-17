@@ -1,4 +1,4 @@
-The following are a list of all AI models that are currently supported by the NIEHS deployment of ToxPipe. Each model is formatted as follows:
+The following are a list of all AI models that are currently supported by the NIEHS deployment of ToxPipe. All models on this page are served via LiteLLM and are thus accessible using the Azure OpenAI schema. Subsets of these models are available via the LibreChat and ToxPipe API applications. Each model is formatted as follows:
 * `model-name` | host/location
 
 ## AI21 Labs Models
