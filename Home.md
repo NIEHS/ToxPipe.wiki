@@ -10,9 +10,8 @@ Below are a few helpful links for getting started. These links may also be acces
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
 * [Langflow](https://db.toxpipe.niehs.nih.gov/) - Tracking and debugging model behavior and expenses (will eventually be moved to https://flows.toxpipe.niehs.nih.gov/)
-* [InterCiteR (repository)](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
-* [ToxPipe Agentic API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
-* [ChemBioTox API](https://rstudio.niehs.nih.gov/chembiotox-api/) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
+* [Langfuse](https://langfuse.toxpipe.niehs.nih.gov/) - Utility for logging, auditing, and management of queries
+* [ToxPipe API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
 * [ToxPipe Evaluations](https://rstudio.niehs.nih.gov/tox-eval/) - Application for running and evaluating ToxPipe models and agents
 
 ## Infrastructure
@@ -21,3 +20,7 @@ Below are a few helpful links for getting started. These links may also be acces
     * ChromaDB - Stores text embeddings for RAG search, Dockerized
 * [Posit Connect server](https://rstudio.niehs.nih.gov/connect/) - Hosts: ToxPipe API, ToxPipe Evaluations app, ChemBioTox API
 * Postgres server (ehsdtt031535.niehs.nih.gov) - Hosts: ChemBioTox, history for ToxPipe agents
+
+## Related Projects
+* [ChemBioTox API](https://github.com/NIEHS/chembiotox-api) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
+* [InterCiteR](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
