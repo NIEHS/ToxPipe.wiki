@@ -5,7 +5,7 @@ Below are a few helpful links for getting started. These links may also be acces
 ## Documentation and References
 * [Manuscript on Overleaf (current)](https://overleaf.niehs.nih.gov/project/684c44d858d8bea115d92b2e)
 * [Manuscript on Word](https://nih.sharepoint.com/:w:/r/sites/NIEHS-ToxPipeTeam/Shared%20Documents/General/Manuscripts/ToxPipe%20-%20Frontiers%20in%20Computational%20Toxicology%20Manuscript_20240919.docx?d=w2fc86e785b024fec9e5778f6cb6846f2&csf=1&web=1&e=94sfRd)
-
+* [ToxPipe Evaluations Documentation](https://niehs.github.io/ToxPipe-Model-Comparison/) - Documentation for model evaluation including scores, tests ran, and methodology
 ## Applications
 * [LiteLLM](https://litellm.toxpipe.niehs.nih.gov/) - API for programmatic access to ToxPipe models
 * [LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
@@ -24,3 +24,4 @@ Below are a few helpful links for getting started. These links may also be acces
 ## Related Projects
 * [ChemBioTox API](https://github.com/NIEHS/chembiotox-api) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
 * [InterCiteR](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
+* [ToxPipe evaluations](https://github.com/NIEHS/ToxPipe-Model-Comparison) - Repository for ToxPipe model evaluation code
