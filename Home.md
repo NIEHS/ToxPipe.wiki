@@ -24,4 +24,5 @@ Below are a few helpful links for getting started. These links may also be acces
 ## Related Projects
 * [ChemBioTox API](https://github.com/NIEHS/chembiotox-api) - API for programmatic access to the ChemBioTox database, accessed by ToxPipe agents
 * [InterCiteR](https://github.com/NIEHS/InterCiteR) - AI tool for getting citations
+* [LBAT](https://github.com/NIEHS/LBAT) - REST API for querying BioC PubMed article data
 * [ToxPipe evaluations](https://github.com/NIEHS/ToxPipe-Model-Comparison) - Repository for ToxPipe model evaluation code
