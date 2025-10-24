@@ -15,6 +15,8 @@ The model name on the left is the exact way the name must be typed to correctly 
 * `amazon-titan-text-premier` | AWS Bedrock
 
 ## Anthropic Claude Models
+* `claude-4.5-haiku` | AWS Bedrock
+* `claude-4.5-sonnet` | AWS Bedrock
 * `claude-4.1-opus` | AWS Bedrock
 * `claude-4-sonnet` | AWS Bedrock
 * `claude-4-opus` | AWS Bedrock
