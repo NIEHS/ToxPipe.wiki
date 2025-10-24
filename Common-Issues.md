@@ -28,5 +28,7 @@ Should instead be:
 
 `Give me a list of all the contributing authors in this paper.`
 
-## Examples
-Providing examples to an AI model as part of its prompt can help it better understand how to respond to a request of a certain format.
+## The model is not following my formatting instructions
+In some cases, a model (especially older/smaller models) may not properly format its output in alignment with instructions you provided it in your prompt. A few changes that may remedy this are listed below:
+* Providing examples to an AI model as part of its prompt can help it better understand how to respond to a request of a certain format, e.g., `Format your answer as a semicolon-delimited list with no other text. For example: item1;item2;item3;...;itemN`.
+*
