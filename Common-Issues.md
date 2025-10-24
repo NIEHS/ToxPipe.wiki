@@ -14,7 +14,7 @@ You may encounter rate limit errors when attempting to quickly and/or repeatedly
 * Try a locally-hosted model via Ollama. 
 * Evaluate how much of your code needs to be performed by an AI model. Can some work be done through "traditional" code?
 * Implement retry with exponential backoff for queries to the model.
-* After exhausting other potential solutions, contact the administrator of your ToxPipe instance for increasing the quota or more specialized support. Please include the name(s) of the models you are using in your request.
+* After exhausting other potential solutions, contact the administrator of your ToxPipe instance for increasing the quota or more specialized support. Please include the name(s) of the model(s) you are using in your request.
 
 # Prompt/query considerations
 LLMs are AI language models - although they may produce content that _appears_ humanlike, they do not "think" in the same way humans do to generate it. Instead, they follow idiosyncrasies that may seem counterintuitive to how a human might solve a problem and thus might require one to change a prompt to better align with what the AI might understand. This section will cover common issues related to prompting and possible solutions.
