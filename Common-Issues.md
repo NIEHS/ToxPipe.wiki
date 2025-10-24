@@ -5,7 +5,7 @@ Start here if your agent/model is not behaving as intended. Keep in mind that AI
 * If your model is not using supplied tools, try switching to a different model - not all models support this type of behavior. For instance, o3-deep-research will not use tools.
 
 # Problems using or accessing models
-## Publisher Model <model name> was not found or your project does not have access to it.
+## "Publisher Model <model name> was not found or your project does not have access to it."
 This error indicates that the model you are attempting to access is either not supported by or no longer available (if once supported by ToxPipe) to ToxPipe. Try a different model type. A list of available models can be found [here](https://litellm.toxpipe.niehs.nih.gov/models).
 
 ## Rate limit errors
