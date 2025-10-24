@@ -26,6 +26,7 @@ These models are confirmed as working properly with the ToxPipe API.
 - mistral-large-2
 - mistral-7b-instruct
 - mixtral-8x7b-instruct
+- claude-4.5-haiku
 - claude-4.5-sonnet
 - claude-4.1-opus
 - claude-4-sonnet
