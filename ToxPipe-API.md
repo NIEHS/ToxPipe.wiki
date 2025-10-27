@@ -27,7 +27,6 @@ These models are confirmed as working properly with the ToxPipe API.
 - mistral-7b-instruct
 - mixtral-8x7b-instruct
 - claude-4.5-haiku
-- claude-4.5-sonnet
 - claude-4.1-opus
 - claude-4-sonnet
 - claude-4-opus
@@ -36,6 +35,7 @@ These models are confirmed as working properly with the ToxPipe API.
 
 ## Partially supported / in-development
 These models may occasionally work with the ToxPipe API: development into understanding and fully supporting these models is ongoing. At the moment, expect performance to be inconsistent and errors to occur as these models do not always use available tools or generate correctly-formatted output.
+- claude-4.5-sonnet (seems to have strict content moderation that gets flagged by chemical-related questions)
 - amazon-nova-lite
 - amazon-nova-pro
 - llama3-3-70b
