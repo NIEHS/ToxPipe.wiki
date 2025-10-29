@@ -38,7 +38,7 @@ These models may occasionally work with the ToxPipe API: development into unders
 - claude-4.5-sonnet (seems to have strict content moderation that gets flagged by chemical-related questions)
 - amazon-nova-lite
 - amazon-nova-pro
-- llama3-3-70b
+- llama3-3-70b (calls chains of tools in a nested way: e.g., QueryCTDGenes(Name2DTXSID(xxxxxx)))
 
 ## Unsupported, future support possible
 These models are currently unsupported by the ToxPipe API and may not work properly. These models hypothetically could work with the ToxPipe API, but this functionality is not under active development.
