@@ -93,5 +93,6 @@ The model name on the left is the exact way the name must be typed to correctly 
 * `text-embedding-3-small` | Azure - https://toxpipe-chat.openai.azure.com
 * `text-embedding-3-large` | Azure - https://toxpipe-chat.openai.azure.com
 * `text-embedding-ada-002` | Azure - https://toxpipe-chat.openai.azure.com
+* `mxbai-embed-large` | Ollama on local GPU server (ehsdttlp30:11434)
 * `ollama-nomic-embed-text` | Ollama on local GPU server (ehsdttlp30:11434)
 * `ollama-stella-en-1.5b-v5` | Ollama on local GPU server (ehsdttlp30:11434)
