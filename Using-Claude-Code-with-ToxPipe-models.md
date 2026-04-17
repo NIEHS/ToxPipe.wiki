@@ -196,6 +196,7 @@ All traffic routes through ToxPipe. No direct Anthropic API calls.
 # Known Issues 
 ## Issue 
 Symptom 
+
 Resolution 
 
 ## Claude Code version incompatibility 
