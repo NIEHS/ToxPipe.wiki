@@ -201,22 +201,27 @@ Resolution
 
 ## Claude Code version incompatibility 
 API Error: Content block is not a text block on every prompt 
+
 Pin to v2.1.45: ```npm install -g @anthropic-ai/claude-code@2.1.45```. Versions above 2.1.45 have a known incompatibility with ToxPipe LiteLLM proxy. 
 
 ## BOM encoding in PowerShell 
 Content-Length: 2 or empty response from curl 
+
 Use ```Out-File -Encoding ascii -NoNewline``` approach in Step 1 
 
 ## Wrong model name 
 Invalid model name passed in model=claude-sonnet-4-6 
+
 Always use ```–model``` flag at launch. Never rely on ```ANTHROPIC_MODEL``` env var. 
 
 ## ```npm``` blocked outside PyCharm 
 running scripts is disabled on this system 
+
 Run npm from PyCharm terminal only. PowerShell execution policy blocks it in standalone windows. 
 
 ## Docker - ```ANTHROPIC_MODEL``` ignored 
 Model name not passed correctly 
+
 Use ```–model``` flag in command, not environment variable 
 
 # Troubleshooting: Which Version Am I Running? 
