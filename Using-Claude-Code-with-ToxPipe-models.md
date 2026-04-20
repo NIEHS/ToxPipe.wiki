@@ -1,11 +1,11 @@
 ToxPipe's Anthropic models are compatible with the Claude Code desktop and command line applications.
 
-__(The following guide was written by Jennifer Serafini and edited for formatting by Parker Combs)__
+_(The following guide was written by Jennifer Serafini and edited for formatting by Parker Combs)_
 
 # Setting Up Claude Code via ToxPipe LiteLLM Proxy 
 Documented by Jennifer Serafini, April 2026 For use by other NIEHS/AFDS developers on Windows GFE 
 
-__A note on authorship: This document was developed collaboratively with Claude (Anthropic), an AI assistant, which assisted with drafting, structure, and technical documentation. All decisions, testing, and validation reflect the judgment and domain expertise of the author. The author takes full responsibility for the content of this document.__
+_A note on authorship: This document was developed collaboratively with Claude (Anthropic), an AI assistant, which assisted with drafting, structure, and technical documentation. All decisions, testing, and validation reflect the judgment and domain expertise of the author. The author takes full responsibility for the content of this document._
 
 ## Overview 
 This document covers two installation methods: 
@@ -62,6 +62,12 @@ Important: Pin to version 2.1.45. Newer versions have a known incompatibility wi
 npm install -g @anthropic-ai/claude-code@2.1.45 
 ```
 
+**Prevent auto-updates**: Claude Code may auto-update to a newer incompatible version. To prevent this, run once after installing: 
+```
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude" 
+'{"autoUpdate": false}' | Out-File -FilePath "$env:USERPROFILE\.claude\settings.json" -Encoding utf8 
+```
+
 ### Step 5A: Set Environment Variables 
 In Powershell (or compatible style, i.e., PyCharm) terminal: 
 ```
@@ -81,13 +87,13 @@ To avoid setting environment variables every session, add them to your PyCharm r
 1. Search “environment variables” in Windows Start 
 2. Click “Edit environment variables for your account” 
 3. Add each variable under User variables 
-No admin rights required for user-level variables 
+4. No admin rights required for user-level variables 
 
 ## Method B: Docker Installation 
 Use this method if Node.js is not available on your GFE. 
 
 ### Step 3B: Add .env File to Project Root 
-Create .env at project root. Never commit this file: 
+Create .env at project root. **Never commit this file**: 
 ```
 ANTHROPIC_API_KEY=your_key_here 
 ```
@@ -150,7 +156,7 @@ Expected build time: approximately 4 minutes. All steps should complete with no 
 docker-compose run --rm claude_code 
 ```
 
-#Session Management (Both Methods) 
+# Session Management (Both Methods) 
 
 ## Method A - Resume after disconnect: 
 ```
@@ -163,6 +169,8 @@ claude --model claude-4.6-sonnet --resume
 docker-compose run --rm claude_code claude --model claude-4.6-sonnet --continue 
 docker-compose run --rm claude_code claude --model claude-4.6-sonnet --resume 
 ```
+
+**Important**: If a session crashes or ends unexpectedly, do not use ```--resume``` with the old session ID. This can carry corrupted state including remapped model names which causes the Invalid model name error. Start a fresh session instead. 
 
 # First Launch Setup 
 On first launch Claude Code will: 
@@ -194,35 +202,17 @@ Response back through proxy -> Claude Code
 All traffic routes through ToxPipe. No direct Anthropic API calls. 
 
 # Known Issues 
-## Issue 
-Symptom 
 
-Resolution 
-
-## Claude Code version incompatibility 
-API Error: Content block is not a text block on every prompt 
-
-Pin to v2.1.45: ```npm install -g @anthropic-ai/claude-code@2.1.45```. Versions above 2.1.45 have a known incompatibility with ToxPipe LiteLLM proxy. 
-
-## BOM encoding in PowerShell 
-Content-Length: 2 or empty response from curl 
-
-Use ```Out-File -Encoding ascii -NoNewline``` approach in Step 1 
-
-## Wrong model name 
-Invalid model name passed in model=claude-sonnet-4-6 
-
-Always use ```–model``` flag at launch. Never rely on ```ANTHROPIC_MODEL``` env var. 
-
-## ```npm``` blocked outside PyCharm 
-running scripts is disabled on this system 
-
-Run npm from PyCharm terminal only. PowerShell execution policy blocks it in standalone windows. 
-
-## Docker - ```ANTHROPIC_MODEL``` ignored 
-Model name not passed correctly 
-
-Use ```–model``` flag in command, not environment variable 
+| Issue | Symptom | Resolution 
+| :--- | :---: | ---: |
+| Left-aligned | Centered | Right-aligned |
+| Claude Code version incompatibility | API Error: Content block is not a text block on every prompt | Pin to v2.1.45: ```npm install -g @anthropic-ai/claude-code@2.1.45```. Versions above 2.1.45 have a known incompatibility with ToxPipe LiteLLM proxy. 
+| Claude Code auto-update | Reverts to incompatible version after install; Content block is not a text block returns after previously working | Disable auto-update - see Troubleshooting: My Version Keeps Auto-Updating below 
+| Corrupted resume session | 400: Invalid model name passed in model=claude-sonnet-4-6 after using ```--resume``` | Do not use ```--resume``` with a session ID from a crashed session. Start a fresh session instead. 
+| BOM encoding in PowerShell | Content-Length: 2 or empty response from curl | Use ```Out-File -Encoding ascii -NoNewline``` approach in Step 1 
+| Wrong model name | Invalid model name passed in ```model=claude-sonnet-4-6``` | Always use ```--model``` flag at launch. Never rely on ```ANTHROPIC_MODEL``` env var. 
+| ```npm``` blocked outside PyCharm | running scripts is disabled on this system | Run ```npm``` from PyCharm terminal only. PowerShell execution policy blocks it in standalone windows. 
+| Docker - ```ANTHROPIC_MODEL``` ignored | Model name not passed correctly | Use ```--model``` flag in command, not environment variable 
 
 # Troubleshooting: Which Version Am I Running? 
 ```
@@ -233,6 +223,41 @@ If above 2.1.45:
 npm install -g @anthropic-ai/claude-code@2.1.45 
 ```
 
-Tested on: Windows GFE, Node.js v24.1.41, npm 11.11.0, Claude Code v2.1.45, LiteLLM proxy, April 2026 
+# Troubleshooting: My Version Keeps Auto-Updating 
 
-Docker tested on: Docker Desktop 27.0.3, Docker Compose v2.28.1 
+Claude Code has a built-in auto-updater that can override your pinned version. If you find it keeps updating past 2.1.45: 
+
+## Step 1: Check your current version 
+```
+claude --version 
+```
+
+## Step 2: Reinstall the pinned version 
+```
+npm install -g @anthropic-ai/claude-code@2.1.45 
+```
+
+## Step 3: Disable auto-updates permanently 
+```
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude" 
+'{"autoUpdate": false}' | Out-File -FilePath "$env:USERPROFILE\.claude\settings.json" -Encoding utf8 
+```
+
+## Step 4: Verify the settings file was created 
+```
+Get-Content "$env:USERPROFILE\.claude\settings.json" 
+```
+Should return: 
+```
+{"autoUpdate": false} 
+```
+
+## Step 5: Launch and verify version again 
+```
+claude --version 
+```
+Should still show 2.1.45 after the next launch. 
+
+_Tested on: Windows GFE, Node.js v24.14.1, npm 11.11.0, Claude Code v2.1.45, LiteLLM proxy, April 2026 _
+
+_Docker tested on: Docker Desktop 27.0.3, Docker Compose v2.28.1 _
