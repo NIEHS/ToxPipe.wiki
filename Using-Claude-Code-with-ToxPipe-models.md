@@ -205,7 +205,6 @@ All traffic routes through ToxPipe. No direct Anthropic API calls.
 
 | Issue | Symptom | Resolution 
 | :--- | :---: | ---: |
-| Left-aligned | Centered | Right-aligned |
 | Claude Code version incompatibility | API Error: Content block is not a text block on every prompt | Pin to v2.1.45: ```npm install -g @anthropic-ai/claude-code@2.1.45```. Versions above 2.1.45 have a known incompatibility with ToxPipe LiteLLM proxy. 
 | Claude Code auto-update | Reverts to incompatible version after install; Content block is not a text block returns after previously working | Disable auto-update - see Troubleshooting: My Version Keeps Auto-Updating below 
 | Corrupted resume session | 400: Invalid model name passed in model=claude-sonnet-4-6 after using ```--resume``` | Do not use ```--resume``` with a session ID from a crashed session. Start a fresh session instead. 
