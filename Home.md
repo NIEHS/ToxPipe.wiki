@@ -11,7 +11,6 @@ Below are a few helpful links for getting started. These links may also be acces
 * [ToxPipe LibreChat](https://chat.toxpipe.niehs.nih.gov/) - ChatGPT-like interface for conversing with ToxPipe models
 * [ToxPipe Langflow](https://db.toxpipe.niehs.nih.gov/) - Tracking and debugging model behavior and expenses (will eventually be moved to https://flows.toxpipe.niehs.nih.gov/)
 * [ToxPipe Langfuse](https://langfuse.toxpipe.niehs.nih.gov/) - Utility for logging, auditing, and management of queries
-* [ToxPipe API](https://rstudio.niehs.nih.gov/toxpipe-api/docs) - API for creating and running AI agents with tool support and for performing AI-driven RAG/literature searches
 * [ToxPipe Evaluations](https://rstudio.niehs.nih.gov/tox-eval/) - Application for running and evaluating ToxPipe models and agents
 
 ## Infrastructure
